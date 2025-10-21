@@ -1,0 +1,15 @@
+{
+  "name": "gestor-estudiantes",
+  "version": "1.0.0",
+  "description": "Pequeño gestor de estudiantes para tareas de examen",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test/test.js"
+  },
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12"
+  }
+}

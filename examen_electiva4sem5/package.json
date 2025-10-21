@@ -1,0 +1,11 @@
+{
+  "name": "inventory-manager",
+  "version": "1.0.0",
+  "description": "Gestión de inventario simple en JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "author": "auto",
+  "license": "MIT"
+}
